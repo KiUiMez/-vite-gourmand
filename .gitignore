@@ -1,0 +1,19 @@
+# Configuration sensible
+config/db.php
+config/mail.php
+.env
+
+# Dépendances
+/vendor/
+/node_modules/
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+/logs/
+
+# Cache
+/cache/
